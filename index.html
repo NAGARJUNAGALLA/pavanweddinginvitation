@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Wedding Invitation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold-gradient: linear-gradient(45deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            --deep-bg: #1a1a1a;
+            --text-light: #f4f4f4;
+            --accent-gold: #d4af37;
+        }
+
+        body {
+            font-family: 'Playfair Display', serif;
+            background-color: var(--deep-bg);
+            background-image: url('https://www.transparenttextures.com/patterns/black-paper.png');
+            color: var(--text-light);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-bottom: 60px;
+            overflow-x: hidden;
+        }
+
+        h1 {
+            font-family: 'Cinzel Decorative', cursive;
+            font-size: 2.5rem;
+            margin: 40px 20px 10px;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-align: center;
+        }
+
+        .subtitle {
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            margin-bottom: 30px;
+            color: var(--accent-gold);
+        }
+
+        /* Photo Gallery Slider */
+        .slider-container {
+            width: 85%;
+            max-width: 550px;
+            height: 400px;
+            overflow: hidden;
+            border-radius: 15px;
+            position: relative;
+            margin-bottom: 40px;
+            border: 3px solid #d4af37;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .slides {
+            display: flex;
+            width: 500%; 
+            height: 100%;
+            animation: slide 20s infinite ease-in-out;
+        }
+
+        .slides img {
+            width: 20%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @keyframes slide {
+            0% { transform: translateX(0%); }
+            20% { transform: translateX(0%); }
+            25% { transform: translateX(-20%); }
+            45% { transform: translateX(-20%); }
+            50% { transform: translateX(-40%); }
+            70% { transform: translateX(-40%); }
+            75% { transform: translateX(-60%); }
+            95% { transform: translateX(-60%); }
+            100% { transform: translateX(0%); }
+        }
+
+        /* Royal Curved Boxes */
+        .info-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.5);
+            border-radius: 80px 5px 80px 5px; /* Elegant curved corners */
+            padding: 40px 25px;
+            width: 80%;
+            max-width: 450px;
+            margin: 20px 0;
+            text-align: center;
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: scale(1.02);
+            border-color: var(--accent-gold);
+        }
+
+        .info-card h2 {
+            font-family: 'Cinzel Decorative', cursive;
+            color: var(--accent-gold);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .info-card p {
+            margin: 8px 0;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: var(--gold-gradient);
+            color: #000;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 30px;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        /* Music Controls */
+        #music-control {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            background: var(--gold-gradient);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+            z-index: 1000;
+            color: black;
+            font-size: 1.2rem;
+        }
+
+        .divider {
+            width: 100px;
+            height: 2px;
+            background: var(--gold-gradient);
+            margin: 10px auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>పుప్పాల వారి వివాహ ఆహ్వానం</h1>
+    <div class="subtitle">You are cordially invited</div>
+
+    <div class="slider-container">
+        <div class="slides">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Couple 1">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" alt="Couple 2">
+            <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=600&q=80" alt="Couple 3">
+            <img src="https://images.unsplash.com/photo-1519225495810-75123122152b?auto=format&fit=crop&w=600&q=80" alt="Couple 4">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Loop back">
+        </div>
+    </div>
+
+    <div class="info-card">
+        <h2>The Marriage Ceremony</h2>
+        <div class="divider"></div>
+        <p>Sunday, October 18, 2026</p>
+        <p><strong>10:00 AM - 01:00 PM</strong></p>
+        <p>The Imperial Palace, Hall A<br>Grand Royal Way, London</p>
+        <a href="https://maps.google.com" target="_blank" class="btn">View on Map</a>
+    </div>
+
+    <div class="info-card">
+        <h2>The Grand Reception</h2>
+        <div class="divider"></div>
+        <p>Monday, October 19, 2026</p>
+        <p><strong>07:00 PM Onwards</strong></p>
+        <p>The Gilded Pavilion<br>Skyline View Estate</p>
+        <a href="https://maps.google.com" target="_blank" class="btn">View on Map</a>
+    </div>
+
+    <div id="music-control" onclick="toggleMusic()">🔊</div>
+    
+    <audio id="bg-music" loop>
+        <source src="your-royal-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const audio = document.getElementById('bg-music');
+        const musicBtn = document.getElementById('music-control');
+
+        function toggleMusic() {
+            if (audio.paused) {
+                audio.play();
+                musicBtn.innerText = "🔇";
+            } else {
+                audio.pause();
+                musicBtn.innerText = "🔊";
+            }
+        }
+    </script>
+</body>
+</html>
